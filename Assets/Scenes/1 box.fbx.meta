@@ -3,7 +3,42 @@ guid: ab193c7c8552f5a4dacf2b02a427d802
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0411\u043E\u043A\u0441 01 _ \u0411\u0435\u043B\u044B\u0435 \u0431\u0443\u043A\u0432\u044B"
+    second: {fileID: 2100000, guid: 6b1a2988f80a14144af652d85ca9cc49, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0411\u043E\u043A\u0441 01 _ \u0411\u0435\u0442\u043E\u043D"
+    second: {fileID: 2100000, guid: 44455cf3358889340865e953554abb79, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0411\u043E\u043A\u0441 01 _ \u041A\u0440\u0430\u0441\u043D\u0430\u044F \u044D\u043C\u0430\u043B\u044C"
+    second: {fileID: 2100000, guid: fad260082187a4c47a6ec3edac1705db, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0411\u043E\u043A\u0441 01 _ \u0420\u0430\u0437\u043C\u0435\u0442\u043A\u0430"
+    second: {fileID: 2100000, guid: 6647104831d06c34ca0be50cd20aa614, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0411\u043E\u043A\u0441 01 _ \u0421\u0432\u0435\u0442\u043B\u044B\u0435 \u0441\u0442\u0435\u043D\u044B"
+    second: {fileID: 2100000, guid: 8c8b72bc4171a9b44859dc8d315b0fe7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0411\u043E\u043A\u0441 01 _ \u0421\u0442\u0430\u043B\u044C"
+    second: {fileID: 2100000, guid: a2397bd2f5915f04e9113606428716bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0411\u043E\u043A\u0441 01 _ \u0427\u0451\u0440\u043D\u0430\u044F \u0440\u0435\u0437\u0438\u043D\u0430"
+    second: {fileID: 2100000, guid: 4ee47b81160f40a4087542939fdb9aeb, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

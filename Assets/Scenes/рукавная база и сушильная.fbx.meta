@@ -3,7 +3,52 @@ guid: 1794e8ecb21c83f4b9a8c72f5f06786f
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0420\u041104 _ \u0411\u0435\u043B\u044B\u0439"
+    second: {fileID: 2100000, guid: 6b50a4382284bd1479e171f266780540, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0420\u041104 _ \u0411\u0435\u0442\u043E\u043D"
+    second: {fileID: 2100000, guid: 6e396fe183fc6be41882e66888627669, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0420\u041104 _ \u0413\u0440\u0430\u0444\u0438\u0442"
+    second: {fileID: 2100000, guid: 7a5fe0c16ce26704fba3ec76e97cf194, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0420\u041104 _ \u041A\u0440\u0430\u0441\u043D\u0430\u044F \u044D\u043C\u0430\u043B\u044C"
+    second: {fileID: 2100000, guid: 8576a686879efc34e93c66f251d2dc67, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0420\u041104 _ \u041A\u0440\u043E\u0432\u043B\u044F"
+    second: {fileID: 2100000, guid: 4d4e09f87e452b840957583f15f3c8f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0420\u041104 _ \u0421\u0438\u043D\u044F\u044F \u044D\u043C\u0430\u043B\u044C"
+    second: {fileID: 2100000, guid: 1ee945adacda96143914fe300c98ce8a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0420\u041104 _ \u0421\u0442\u0430\u043B\u044C"
+    second: {fileID: 2100000, guid: 8681f0a95b67e384aa9ac804ff953c5f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0420\u041104 _ \u0421\u0442\u0435\u043D\u044B"
+    second: {fileID: 2100000, guid: 57710dd70fda4684fa1a61c550186c26, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0420\u041104 _ \u0422\u043A\u0430\u043D\u044C \u0440\u0443\u043A\u0430\u0432\u0430"
+    second: {fileID: 2100000, guid: beaa51662cbc6474da19f41caa6945c5, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

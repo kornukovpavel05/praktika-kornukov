@@ -3,7 +3,77 @@ guid: b404c19d17c9e954681141888300a4a2
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u0411\u0435\u043B\u0430\u044F \u0430\u0432\u0442\u043E\u043C\u043E\u0431\u0438\u043B\u044C\u043D\u0430\u044F \u044D\u043C\u0430\u043B\u044C"
+    second: {fileID: 2100000, guid: 6fbc5064fec6b874296d49553651042e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u0413\u0440\u0430\u0444\u0438\u0442"
+    second: {fileID: 2100000, guid: b0a7d82e5c085bb46b9852c87fb3b67f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0430\u0432\u0442\u043E\u043C\u043E\u0431\u0438\u043B\u044C\u043D\u0430\u044F \u044D\u043C\u0430\u043B\u044C"
+    second: {fileID: 2100000, guid: c53740989200f8744bf1b789855eef4a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u041A\u0440\u043E\u043C\u043A\u0430 \u0442\u043A\u0430\u043D\u0438"
+    second: {fileID: 2100000, guid: 8d2be34895ebe3f4c936af95308e8d8d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u041E\u0440\u0430\u043D\u0436\u0435\u0432\u0430\u044F \u044D\u043C\u0431\u043B\u0435\u043C\u0430"
+    second: {fileID: 2100000, guid: 7420df76ee2b10e4d9a9d78af8860a54, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u041E\u0446\u0438\u043D\u043A\u043E\u0432\u0430\u043D\u043D\u044B\u0439 \u043C\u0435\u0442\u0430\u043B\u043B"
+    second: {fileID: 2100000, guid: 774e09a4fe544dc47b2815524ba27ed4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u041F\u043E\u0432\u043E\u0440\u043E\u0442\u043D\u0438\u043A\u0438"
+    second: {fileID: 2100000, guid: f7307c9ae82f8c948a337f6cf849232c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u0420\u0435\u0437\u0438\u043D\u0430"
+    second: {fileID: 2100000, guid: 80c8e135eeb516b48b094f7df69389ea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u0420\u0443\u043A\u0430\u0432\u043D\u0430\u044F \u0442\u043A\u0430\u043D\u044C"
+    second: {fileID: 2100000, guid: 5016a4fe418b01a45b3ef7ac31f899e9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u0421\u0432\u0435\u0442\u043B\u044B\u0439 \u0430\u043B\u044E\u043C\u0438\u043D\u0438\u0439"
+    second: {fileID: 2100000, guid: 5c9d85f8e1e6d894eb53e0a8f2af1653, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u0421\u0438\u043D\u0438\u0439 \u0440\u0430\u0441\u0441\u0435\u0438\u0432\u0430\u0442\u0435\u043B\u044C"
+    second: {fileID: 2100000, guid: 6d5ea6cf7d28d4949bd44ac8d5bd6d7e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u0421\u0442\u043E\u043F-\u0441\u0438\u0433\u043D\u0430\u043B\u044B"
+    second: {fileID: 2100000, guid: f66ca73ced3633447a53a09c33fa5f17, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u0422\u043E\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0435 \u0441\u0442\u0451\u043A\u043B\u0430"
+    second: {fileID: 2100000, guid: 533030b5d7598e9479a178f50fb53d57, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u0410\u042640 _ \u0424\u0430\u0440\u044B"
+    second: {fileID: 2100000, guid: 9f2ce8b9b52f7f140b7322b759fb605f, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
